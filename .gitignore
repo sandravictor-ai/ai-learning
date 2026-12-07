@@ -1,0 +1,69 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Code quality and testing caches
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+secrets/
+credentials.json
+*.pem
+*.key
+
+# Datasets and confidential data
+datasets/*
+!datasets/README.md
+!datasets/.gitkeep
+
+# Trained machine learning models
+*.pkl
+*.joblib
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+
+# Experiment outputs
+outputs/
+logs/
+checkpoints/
+wandb/
+mlruns/
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Python build files
+build/
+dist/
+*.egg-info/
